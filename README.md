@@ -1,16 +1,34 @@
-# Nutrition Planner Preview
+# Nutrition Planner
 
-Explore the Bangla interface with an imaginary profile. The AI service is disabled. This UI prototype is not medical advice.
+![React](https://img.shields.io/badge/React-BBFF39?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-151815?style=flat-square) ![Vite](https://img.shields.io/badge/Vite-151815?style=flat-square) ![Bangla UI](https://img.shields.io/badge/Bangla%20UI-151815?style=flat-square)
+
+A Bangla meal planning interface with stage selection, meal cards and daily routines.
+
+## Explore a daily routine
+
+1. Use a fictional profile to explore the Bangla onboarding screens.
+2. Select a stage and browse the meal cards for that stage.
+3. Compare the meal plan with the daily routine and tips screens.
+
+> [!NOTE]
+> The interface uses example content with AI services disabled. It provides no personalized medical advice. Do not enter health information.
 
 ## Run locally
 
-Use Node.js 22.13+ or 24 and npm.
+Use Node.js 22.13+ or 24 and npm. From the repository root, run
 
-    npm ci --legacy-peer-deps
-    npm run dev
+```bash
+npm ci --legacy-peer-deps
+npm run dev
+```
 
-Open the local URL printed by the development server. Use npm run build to create a production bundle.
+Open the URL printed in the terminal. Run `npm run build` to create a production build.
 
-## Usage notes
+## Explore the code
 
-Use only fictional data in a fresh test profile. Sample users are public examples, not authentication. This copy is isolated from the original backend. It requires no API keys or environment files. Some frontends use third-party fonts, images, scripts or browser storage. Do not connect a production service or enter private information.
+- [Meal data](./data/mealData.ts)
+- [Routine screen](./components/RoutineScreen.tsx)
+
+---
+
+[More projects by Mohit](https://github.com/mohitdevbd?tab=repositories)
